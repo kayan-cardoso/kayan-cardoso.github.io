@@ -30,17 +30,22 @@ body {
 /* 2. Cabeçalho */
 
 .cabecalho {
+    width: 100%;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 24px;
+    padding: 24px 32px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 32px;
+
     border-bottom: 1px solid var(--cor-borda);
 }
 
 .logo {
-    font-size: 28px;
+    flex-shrink: 0;
+    font-size: 22px;
     font-weight: 800;
     color: var(--cor-texto);
     text-decoration: none;
@@ -52,7 +57,10 @@ body {
 
 .navegacao {
     display: flex;
-    gap: 28px;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 32px;
 }
 
 .navegacao a {
@@ -69,9 +77,10 @@ body {
 /* 3. Apresentação principal */
 
 .apresentacao {
-    max-width: 850px;
+    width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 120px 24px 110px;
+    padding: 120px 32px 110px;
 }
 
 .etiqueta {
@@ -161,9 +170,10 @@ body {
 /* 6. Demais seções */
 
 .secao {
-    max-width: 850px;
+    width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 70px 24px;
+    padding: 80px 32px;
     border-top: 1px solid var(--cor-borda);
 }
 
@@ -188,43 +198,6 @@ body {
     background-color: var(--cor-fundo-suave);
 }
 
-/* 8. Adaptação para telas menores */
-
-@media (max-width: 600px) {
-    .cabecalho {
-        padding: 18px 20px;
-        align-items: flex-start;
-        gap: 16px;
-    }
-
-    .navegacao {
-        justify-content: flex-end;
-        flex-wrap: wrap;
-        gap: 10px 16px;
-    }
-
-    .navegacao a {
-        font-size: 12px;
-    }
-
-    .apresentacao {
-        padding: 80px 24px;
-    }
-
-    .apresentacao h1 {
-        letter-spacing: -1.5px;
-    }
-
-    .descricao {
-        font-size: 15px;
-    }
-
-    .secao {
-        padding: 55px 24px;
-    }
-}
-
-
 /* Projetos em destaque */
 
 .introducao-projetos {
@@ -235,7 +208,7 @@ body {
 .grade-projetos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    gap: 28px;
     margin-top: 32px;
 }
 
@@ -341,17 +314,6 @@ body {
     text-decoration: underline;
 }
 
-/* Ajustes para celulares */
-
-@media (max-width: 700px) {
-    .grade-projetos {
-        grid-template-columns: 1fr;
-    }
-
-    .card-projeto {
-        padding: 22px;
-    }
-}
 
 .imagem-projeto {
     width: 100%;
@@ -368,4 +330,64 @@ body {
     height: 100%;
     object-fit: cover;
     object-position: center;
+}
+
+
+.card-em-breve {
+    border-style: dashed;
+    background-color: var(--cor-fundo-suave);
+}
+
+.card-em-breve:hover {
+    border-color: var(--cor-destaque);
+}
+
+.categoria-futuro {
+    background-color: #f1f5f9;
+    color: var(--cor-texto-secundario);
+}
+
+.texto-em-breve {
+    color: var(--cor-texto-secundario);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 700px) {
+    .cabecalho {
+        padding: 18px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .navegacao {
+        justify-content: flex-start;
+        gap: 12px 20px;
+    }
+
+    .apresentacao {
+        padding: 80px 24px;
+    }
+
+    .apresentacao h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .descricao {
+        font-size: 15px;
+    }
+
+    .secao {
+        padding: 55px 24px;
+    }
+
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+
+    .card-projeto {
+        padding: 22px;
+    }
 }
