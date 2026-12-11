@@ -1,284 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Kayan, engenheiro e analista de dados: pipelines, streaming e dashboards.">
-    <title>Kayan | Engenheiro e Analista de Dados</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Portfólio de Kayan Cardoso. Projetos de engenharia e análise de dados com Python, Kafka, Polars e visualização.">
+  <title>Kayan Cardoso — Engenharia e Análise de Dados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="cabecalho">
-        <a href="#inicio" class="logo">Kayan<span>.</span> </a>
-
-        <nav class="navegacao" aria-label="Navegação principal">
-            <a href="#sobre">Sobre</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#tecnologias">Tecnologias</a>
-            <a href="#contato">Contato</a>
-        </nav>
-    </header>
-
-    <main>
-        <section class="apresentacao" id="inicio">
-            <p class="etiqueta">PORTFÓLIO DE DADOS</p>
-
-            <h1>
-                Transformando dados em 
-                <span>soluções.</span>
-            </h1>
-
-            <p class="descricao">
-                Olá! Sou Kayan, profissional da área de dados com foco
-                em análise e engenharia de dados. Desenvolvo soluções
-                utilizando Python, SQL e tecnologias para construção
-                de pipelines e processamento de dados.
-            </p>
-
-            <div class="acoes">
-                <a href="#projetos" class="botao botao-principal">
-                    Conheça meus projetos
-                </a>
-
-                <a href="#contato" class="botao botao-secundario">
-                    Entre em contato
-                </a>
-            </div>
-
-            <div class="indicador">
-                <span class="ponto"></span>
-                Análise de dados · Engenharia de dados
-            </div>
-        </section>
-
-        <section class="secao" id="sobre">
-            <p class="etiqueta"> 01 / SOBRE</p>
-            <h2>Sobre mim</h2>
-            <p>
-               Esta seção contará um pouco da minha trajetória
-               profissional e dos meus interesses na área de dados.
-            </p>
-        </section>
-
-        
-        <section class="secao" id="projetos">
-            <p class="etiqueta">02 / PROJETOS</p>
-
-            <h2>Projetos em destaque</h2>
-
-            <p class="introducao-projetos">
-                Projetos práticos envolvendo engenharia de dados,
-                processamento, análise e visualização de informações.
-            </p>
-
-            <div class="grade-projetos">
-
-                <article class="card-projeto">
-                    <div class="imagem-projeto">
-                        <img
-                            src="assets/images/tela-inicial.png"
-                            alt="Dashboard de cotações de criptomoedas em tempo real"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="projeto-topo">
-                        <span class="categoria">Engenharia de Dados</span>
-                        <span class="icone-projeto" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="1.7"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M3 3v18h18"/>
-                                <path d="m7 14 4-4 4 3 5-7"/>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <h3>Dashboard de Cotações Cripto</h3>
-
-                    <p class="descricao-projeto">
-                        Pipeline de dados em tempo real que coleta cotações
-                        da API da Binance, transmite eventos pelo Apache Kafka
-                        e disponibiliza os dados no Apache Pinot para consulta
-                        e visualização em um dashboard Streamlit.
-                    </p>
-
-                    <div class="tecnologias-projeto">
-                        <span>Python</span>
-                        <span>Docker</span>
-                        <span>Apache Kafka</span>
-                        <span>Apache Pinot</span>
-                        <span>Streamlit</span>
-                    </div>
-
-                    <div class="links-projeto">
-                        <a
-                            href="https://github.com/kayan-cardoso/kafka_streaming_binance"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Ver código-fonte
-                            <span aria-hidden="true">↗</span>
-                        </a>
-
-                    </div>
-                </article>
-
-                <article class="card-projeto">
-                    <div class="imagem-projeto">
-                        <img
-                            src="assets/images/tela-upload-excel.png"
-                            alt="Captura de tela do projeto"
-                            loading="lazy"
-                        >
-                    </div>
-
-                    <div class="projeto-topo">
-                        <span class="categoria">Automação de processo</span>
-                        <span class="icone-projeto" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="1.7"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M3 3v18h18"/>
-                                <path d="m7 14 4-4 4 3 5-7"/>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <h3>Automação de processos</h3>
-
-                    <p class="descricao-projeto">
-                        Automação de processos anteriormente realizados em Excel, utilizando Python para implementação da lógica de negócio, 
-                        processamento de arquivos e geração de resultados. A solução conta com interface para upload de arquivos e 
-                        execução em containers Docker, proporcionando maior eficiência, redução de retrabalho e otimização do tempo operacional.
-                    </p>
-
-                    <div class="tecnologias-projeto">
-                        <span>Python</span>
-                        <span>Polars</span>
-                        <span>Streamlit</span>
-                        <span>Docker</span>
-                    </div>
-
-                    <div class="links-projeto">
-                        <a
-                            href="https://github.com/kayan-cardoso/logical-relatorio-polars.git"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Ver código-fonte ↗
-                        </a>
-                    </div>
-                </article>
-
-                <article class="card-projeto card-em-breve">
-                    <div class="projeto-topo">
-                        <span class="categoria categoria-futuro">Em desenvolvimento</span>
-                        <span class="icone-projeto" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="1.7"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="9"/>
-                                <path d="M12 7v5l3 2"/>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <h3>Novos projetos em breve</h3>
-
-                    <p class="descricao-projeto">
-                        Estou desenvolvendo novos projetos práticos para
-                        explorar tecnologias, aprimorar minhas habilidades
-                        e compartilhar aprendizados na área de dados.
-                    </p>
-
-                    <div class="tecnologias-projeto">
-                        <span>Em construção</span>
-                        <span>Novos desafios</span>
-                    </div>
-
-                    <div class="links-projeto">
-                        <span class="texto-em-breve">Mais novidades em breve</span>
-                    </div>
-                </article>
-
-
-            </div>
-
-        </section>
-
-
-        <section class="secao" id="tecnologias">
-            <p class="etiqueta">03 / TECNOLOGIAS</p>
-            <h2>Ferramentas e tecnologias</h2>
-            <p>Python · SQL · Docker · Apache Kafka · Apache Pinot · Streamlit</p>
-        </section>
-
-        
-        <section class="secao" id="contato">
-            <p class="etiqueta">04 / CONTATO</p>
-
-            <h2>Vamos nos conectar?</h2>
-
-            <p class="introducao-contato">
-                Acesse meus perfis profissionais para conhecer
-                minha trajetória e acompanhar meus projetos.
-            </p>
-            
-            <div class="links-contato">
-
-                <a
-                    class="link-contato"
-                    href="https://www.linkedin.com/in/SEU-USUARIO/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <div class="contato-cabecalho">
-                        <svg class="icone-contato" viewBox="0 0 24 24"
-                            fill="currentColor" aria-hidden="true">
-                            <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
-                        </svg>
-
-                        <span class="nome-link">LinkedIn</span>
-                        <span class="seta-link" aria-hidden="true">↗</span>
-                    </div>
-
-                    <span class="descricao-link">
-                        Minha trajetória profissional
-                    </span>
-                </a>
-
-                <a
-                    class="link-contato"
-                    href="https://github.com/SEU-USUARIO"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <div class="contato-cabecalho">
-                        <svg class="icone-contato" viewBox="0 0 24 24"
-                            fill="currentColor" aria-hidden="true">
-                            <path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.76.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/>
-                        </svg>
-
-                        <span class="nome-link">GitHub</span>
-                        <span class="seta-link" aria-hidden="true">↗</span>
-                    </div>
-
-                    <span class="descricao-link">
-                        Meus projetos e códigos
-                    </span>
-                </a>
-
-            </div>
-
-
-        </section>
-
-    </main>
-
-    <footer class="rodape">
-        <p>© 2026 Kayan · Portfólio de Dados</p>
-    </footer>
-
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="top-shell" id="inicio">
+    <div class="cabecalho container">
+      <a class="logo" href="#inicio" aria-label="Kayan Cardoso, início">KC<span class="logo-ponto">.</span><span class="logo-nome">Kayan Cardoso</span></a>
+      <nav class="navegacao" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a class="nav-contato" href="#contato">Acompanhe</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero-shell">
+      <section class="hero container" aria-labelledby="titulo-principal">
+        <div class="hero-conteudo">
+          <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO · ENGENHARIA & ANÁLISE DE DADOS</p>
+          <h1 id="titulo-principal">Dados que saem do processamento e <em>chegam à decisão.</em></h1>
+          <p class="hero-descricao">Sou Kayan Cardoso. Desenvolvo pipelines, automatizo processos e transformo dados em visualizações que tornam a informação mais útil no dia a dia.</p>
+          <div class="acoes">
+            <a class="botao botao-claro" href="#projetos">Explorar projetos</a>
+            <a class="botao botao-texto" href="https://github.com/kayan-cardoso">Abrir meu GitHub</a>
+          </div>
+          <p class="hero-rodape">Python <span>·</span> SQL <span>·</span> Engenharia de dados <span>·</span> Visualização</p>
+        </div>
+        <figure class="hero-visual">
+          <div class="visual-topo">
+            <span class="visual-marca">PROJETO EM DESTAQUE</span>
+          </div>
+          <div class="visual-imagem">
+            <img src="assets/images/tela-inicial.png" alt="Dashboard com cotações e gráficos de criptomoedas" width="1892" height="757" fetchpriority="high">
+          </div>
+          <figcaption class="visual-rodape">
+            <strong>Dados em tempo real</strong>
+            <span>Da coleta à visualização</span>
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+  <div class="faixa-processo">
+    <ol class="container faixa-conteudo" aria-label="Etapas do trabalho com dados">
+      <li>Coleta</li>
+      <li>Processamento</li>
+      <li>Análise</li>
+      <li>Visualização</li>
+    </ol>
+  </div>
+  <section class="secao projetos container" id="projetos" aria-labelledby="titulo-projetos">
+    <div class="secao-cabecalho">
+      <div>
+        <p class="eyebrow eyebrow-escuro">TRABALHOS SELECIONADOS</p>
+        <h2 id="titulo-projetos">Projetos em destaque<span class="ponto-titulo">.</span></h2>
+      </div>
+      <p>Aplicações práticas que conectam engenharia, processamento e apresentação de dados.</p>
+    </div>
+    <div class="grade-projetos">
+      <article class="card-projeto">
+        <div class="projeto-imagem projeto-imagem-cripto">
+          <img src="assets/images/tela-inicial.png" alt="Visão do mercado no dashboard de criptomoedas" width="1892" height="757" loading="lazy">
+        </div>
+        <div class="projeto-corpo">
+          <p class="projeto-tipo">ENGENHARIA DE DADOS <span> / </span> STREAMING</p>
+          <h3>Dashboard de cotações cripto</h3>
+          <p class="projeto-descricao">Um fluxo de dados em tempo real: cotações da Binance passam pelo Kafka, são consultadas no Apache Pinot e ganham uma interface interativa em Streamlit.</p>
+          <ul class="tags" aria-label="Tecnologias do projeto">
+            <li>Python</li><li>Kafka</li><li>Apache Pinot</li><li>Streamlit</li><li>Docker</li>
+          </ul>
+          <a class="link-projeto" href="https://github.com/kayan-cardoso/kafka_streaming_binance">Ver projeto no GitHub</a>
+        </div>
+      </article>
+      <article class="card-projeto">
+        <div class="projeto-imagem projeto-imagem-automacao">
+          <img src="assets/images/tela-upload-excel.png" alt="Tela para envio de planilhas no projeto de automação" width="1790" height="872" loading="lazy">
+        </div>
+        <div class="projeto-corpo">
+          <p class="projeto-tipo">AUTOMAÇÃO <span> / </span> PROCESSAMENTO</p>
+          <h3>Automação de processos com planilhas</h3>
+          <p class="projeto-descricao">Uma solução para processar arquivos Excel com lógica de negócio em Python e Polars. A interface permite enviar arquivos e executar o fluxo em containers Docker.</p>
+          <ul class="tags" aria-label="Tecnologias do projeto">
+            <li>Python</li><li>Polars</li><li>Streamlit</li><li>Docker</li>
+          </ul>
+          <a class="link-projeto" href="https://github.com/kayan-cardoso/logical-relatorio-polars">Ver projeto no GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="sobre-bloco" id="sobre" aria-labelledby="titulo-sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-chamada">
+        <p class="eyebrow eyebrow-escuro">SOBRE MIM</p>
+        <h2 id="titulo-sobre">Da estrutura ao significado dos dados<span class="ponto-titulo">.</span></h2>
+      </div>
+      <div class="sobre-texto">
+        <p>Meu trabalho une engenharia e análise de dados. Gosto de construir o caminho completo da informação: receber dados, organizar o processamento e criar uma forma clara de explorá-los.</p>
+        <p>Nos projetos apresentados aqui, esse interesse aparece tanto em um pipeline de streaming para o mercado cripto quanto na automação de rotinas baseadas em planilhas.</p>
+        <a href="#tecnologias" class="link-inline">Conheça as ferramentas que utilizo</a>
+      </div>
+    </div>
+  </section>
+  <section class="secao tecnologias container" id="tecnologias" aria-labelledby="titulo-tecnologias">
+    <div class="secao-cabecalho">
+      <div>
+        <p class="eyebrow eyebrow-escuro">FERRAMENTAS & TECNOLOGIAS</p>
+        <h2 id="titulo-tecnologias">Meu conjunto de ferramentas<span class="ponto-titulo">.</span></h2>
+      </div>
+      <p>Tecnologias aplicadas nos projetos, do tratamento dos dados à interface final.</p>
+    </div>
+    <div class="tecnologia-grid">
+      <div class="tecnologia-item">
+        <h3>Linguagens & processamento</h3>
+        <p>Python · SQL · Polars</p>
+      </div>
+      <div class="tecnologia-item">
+        <h3>Dados & infraestrutura</h3>
+        <p>Apache Kafka · Apache Pinot · Docker</p>
+      </div>
+      <div class="tecnologia-item">
+        <h3>Interfaces & visualização</h3>
+        <p>Streamlit · Dashboards interativos</p>
+      </div>
+    </div>
+  </section>
+  <section class="contato-bloco" id="contato" aria-labelledby="titulo-contato">
+    <div class="container contato-grid">
+      <div>
+        <p class="eyebrow">ACOMPANHE MEU TRABALHO</p>
+        <h2 id="titulo-contato">Projetos abertos para <em>explorar em detalhes.</em></h2>
+        <p>Veja o código e acompanhe meus próximos projetos no GitHub.</p>
+      </div>
+      <a class="botao botao-claro contato-botao" href="https://github.com/kayan-cardoso">Acessar meu GitHub</a>
+    </div>
+  </section>
+  </main>
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <span class="rodape-marca">KC<span>.</span> <small>Kayan Cardoso</small></span>
+      <p>Engenharia & Análise de Dados</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
 </body>
 </html>
